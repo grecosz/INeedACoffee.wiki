@@ -41,7 +41,7 @@ Utilizamos o jogo To The Moon para construir a ideia da atmosfera do nosso jogo.
 </p>
 
 
-**_ Silent Hill 4: The Room_**
+**_Silent Hill 4: The Room_**
 
 Pegamos o conceito dos ambientes desse Silent Hill, pois eles retratam a mente do protagonista e seus mais profundos medos. Utilizaremos essa estrutura para o "Ato 4 - Aceitação", onde Danilo se vê diante de uma porta que o levará para a maior descoberta que ele já fez em toda sua vida de detetive.
 
