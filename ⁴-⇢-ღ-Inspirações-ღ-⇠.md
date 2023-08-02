@@ -36,6 +36,8 @@ _I need you like I need a broken leg_ <br>
 
 Utilizamos o jogo To The Moon para construir a ideia da atmosfera do nosso jogo. Nosso principal propósito foi criar algo melancólico, investigador e bonito, tanto visualmente quanto narrativamente.
 
+<p align="center">
+<img src= "https://github.com/grecosz/INeedACoffee/assets/94694482/fe255b2e-555f-47dc-bdad-0f27462bffe3">
+</p>
 
-![to the moon](https://github.com/grecosz/INeedACoffee/assets/94694482/fe255b2e-555f-47dc-bdad-0f27462bffe3)
 
