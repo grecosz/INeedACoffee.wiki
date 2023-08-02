@@ -30,3 +30,9 @@ _I need you like I need a broken leg_ <br>
 
 
 
+## Jogos
+
+**_To The Moon_**
+
+Utilizamos o jogo To The Moon para construir a ideia da atmosfera do nosso jogo. Nosso principal propósito foi criar algo melancólico, investigador e bonito, tanto visualmente quanto narrativamente.
+
