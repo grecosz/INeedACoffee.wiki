@@ -1,1 +1,1 @@
-Welcome to the INeedACoffee wiki!
+:nail_care: 
