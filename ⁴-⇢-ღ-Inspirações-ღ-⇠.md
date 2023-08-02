@@ -2,6 +2,14 @@
 
 **_Tempo Perdido - Legião Urbana_**
 
+_❝Todos os dias_ <br>
+_Antes de dormir_ <br>
+_Lembro e esqueço_ <br>
+_Como foi o dia_ <br>
+_Sempre em frente_ <br>
+_Não temos tempo a perder❞_ <br>
+
+
 _❝Não tenho medo do escuro_ <br>
 _Mas deixe as luzes_ <br>
 _Acesas agora_ <br>
@@ -11,3 +19,5 @@ _E o que foi prometido_ <br>
 _Ninguém prometeu_ <br>
 _Nem foi tempo perdido_ <br>
 _Somos tão jovens❞_ <br>
+
+
