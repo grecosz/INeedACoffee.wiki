@@ -48,3 +48,12 @@ Pegamos o conceito dos ambientes desse Silent Hill, pois eles retratam a mente d
 <p align="center">
 <img src= "https://github.com/grecosz/INeedACoffee/blob/main/Imagens/silent%20hill.png?raw=true">
 </p>
+
+
+**_Yuppie Psycho_**
+
+Foi daqui que tiramos nossa inspiração para os gráficos do jogo e para as concept arts do Danilo e da Cecília.
+
+<p align="center">
+<img src= "https://github.com/grecosz/INeedACoffee/blob/main/Imagens/silent%20hill.png?raw=true">
+</p>
