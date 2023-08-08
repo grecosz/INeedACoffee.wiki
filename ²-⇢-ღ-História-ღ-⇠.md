@@ -30,8 +30,7 @@ Após ser despedido, Danilo volta para casa. Mesmo que esteja decepcionado, ele 
 
 ## Ato 4 - Aceitação
 
-O protagonista entra em um dos cômodos de sua casa
-
+<> sem spoiler por enquanto <>
 
 
 
