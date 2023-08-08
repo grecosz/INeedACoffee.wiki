@@ -1,8 +1,9 @@
-## Mecânicas principais
+## Mecânicas Principais
 
-Sendo muito inspirado por jogos de investigação e em jogos no estilo "rpg maker" nossas mecânicas principais consistem em ideias bem simples onde o jogador deve interagir com objetos do cenário e assim juntar pistas que quando a maior parte delas já tiverem sido interagidas a historia desenrolara por meio de uma cutsenes e assim puxando a próxima cena.
-A interação é feita de forma que depois que o botão E é apertado o item toma conta da maior parte da tela enquanto o background fica com um leve blur e brilho diminuído e então uma caixa de texto aparece onde uma descrição do item é apresentado e logo após o protagonista faz um comentário sobre o item.
+Sendo grandemente inspiradas por jogos de investigação e no estilo "RPG Maker", nossas mecânicas principais consistem em uma gameplay simples, onde o jogador deve interagir com objetos do cenário e assim juntar pistas, fazendo com que a história se desenrole por meio de cutsenes que puxarão as próximas cenas.
+A interação é feita por meio do pressionamento do botão E, e faz com que o item tome conta da maior parte da tela enquanto o background fica com um leve efeito blur com brilho diminuído. Uma caixa de texto aparece, uma descrição do item é apresentada e o protagonista faz um comentário sobre o item.
+Tudo isso será feito através de colisores, raycasts, HUDs, transições de cena e etc.
 
 ## Controles
 
-Como a base é algo bem simples os controles seguem a mesma logica sendo usado **W,A,S,D** para o controle de movimentação do personagem e o botão **E** para interações com o ambiente e pistas.
+O jogo é feito com o intuito de ser jogado no computador, e por isso optamos pelos controles padrões do teclado **W,A,S,D** para o controle de movimentação do personagem e o botão **E** para interações com o ambiente e pistas. A navegação pelo menu e opções pode ser feita com o mouse.
