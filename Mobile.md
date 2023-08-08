@@ -1,0 +1,1 @@
+Nosso desenvolvimento mobile se baseia em um guia/wiki para o jogo, onde o usuário terá acesso a todos os documentos e músicas do jogo, incluindo aqueles que ele não encontrou em sua investigação. Ou seja, além de poder curtir novamente a OST (_original soundtrack_) do jogo, ele pode também descobrir as eventuais pistas que deixou passar.
