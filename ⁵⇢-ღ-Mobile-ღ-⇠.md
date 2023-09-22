@@ -15,11 +15,14 @@ Nosso menu é a primeira tela do aplicativo, aparecendo logo após a splash art 
 
 ## Personagens
 
+Temos 2 personagens em nosso jogo, e nessa tela mostramos sua arte e também um pequeno resumo da sua personalidade.
 <p align="center">
 <img src="https://github.com/grecosz/INeedACoffee/blob/main/Imagens/androidmenu.png?raw=true" alt="drawing" width="500"/>
 </p>
 
 ## Cenas
+
+O jogo possui 3 cenas + menu. A primeira cena é a investigação e recolhimento de pistas, a segunda é o monstro seguindo Danilo e a terceira é Cecília chorando, tendo um monólogo quase igual ao do começo do jogo.
 
 <p align="center">
 <img src="https://github.com/grecosz/INeedACoffee/blob/main/Imagens/androidmenu.png?raw=true" alt="drawing" width="500"/>
@@ -27,11 +30,15 @@ Nosso menu é a primeira tela do aplicativo, aparecendo logo após a splash art 
 
 ## Músicas
 
+Desenvolvemos uma soundtrack original do jogo, onde as músicas foram feitas 100% do 0. Nessa aba, mostramos as músicas e temos um botão que leva o usuário a um link do Youtube com todas as músicas.
+
 <p align="center">
 <img src="https://github.com/grecosz/INeedACoffee/blob/main/Imagens/androidmenu.png?raw=true" alt="drawing" width="500"/>
 </p>
 
 ## Pistas
+
+Todas as pistas que o jogador pode encontrar no jogo. Ele pode aproveitar para ver quais delas ele não achou enquanto jogava.
 
 <p align="center">
 <img src="https://github.com/grecosz/INeedACoffee/blob/main/Imagens/androidmenu.png?raw=true" alt="drawing" width="500"/>
@@ -39,6 +46,7 @@ Nosso menu é a primeira tela do aplicativo, aparecendo logo após a splash art 
 
 ## Créditos
 
+Os créditos de desenvolvimento do game.
 <p align="center">
 <img src="https://github.com/grecosz/INeedACoffee/blob/main/Imagens/androidmenu.png?raw=true" alt="drawing" width="500"/>
 </p>
